@@ -180,7 +180,7 @@ Supported form values in the frontend include currencies `USD`, `NGN`, `EUR`, an
 
 ## Deployment
 
-The repository metadata links to a Vercel-hosted frontend at [subverse-frontend.vercel.app](https://subverse-frontend.vercel.app). The source includes the standard Next.js `build` and `start` scripts; no Docker, Compose, or deployment workflow configuration is present in the repository.
+The repository metadata links to a Vercel-hosted frontend at [subversee.vercel.app](https://subversee.vercel.app). The source includes the standard Next.js `build` and `start` scripts; no Docker, Compose, or deployment workflow configuration is present in the repository.
 
 For deployment, configure `BASE_URL` in the hosting provider's server-side environment settings to point to the deployed companion API, then deploy this Next.js application using a compatible Node.js runtime or the provider's Next.js integration. Ensure the API is reachable from the frontend server and allows the required requests. Production sign-in cookies use the `Secure` attribute.
 
