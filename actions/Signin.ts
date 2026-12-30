@@ -30,12 +30,14 @@ const SignIn = async (
     const validatedData = validationResult.data;
 
     const res = await fetch(url, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(validatedData),
-    });
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json",
+    "User-Agent": "Subverse-Frontend/1.0",
+  },
+  body: JSON.stringify(validatedData),
+  cache: "no-store",
+});
 
     data = await res.json();
 
